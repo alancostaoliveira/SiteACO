@@ -1,0 +1,1168 @@
+<!doctype html>
+<html lang="pt-BR" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alan Costa de Oliveira | Cloud, Linux, Redes & Full Stack</title>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="script.js"></script>
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body
+    class="bg-slate-50 text-slate-800 dark:bg-[#0b1120] dark:text-slate-200 font-sans antialiased transition-colors duration-300 selection:bg-cyan-500/30 selection:text-cyan-400"
+  >
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header
+      class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-[#0b1120]/80 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 transition-colors duration-300"
+    >
+      <nav
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between"
+      >
+        <!-- Brand Logo -->
+        <a
+          href="#inicio"
+          class="font-display font-bold text-xl tracking-tight flex items-center gap-2"
+        >
+          <span
+            class="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-500 to-emerald-500 flex items-center justify-center text-white text-sm font-extrabold shadow-md shadow-cyan-500/20"
+            >AO</span
+          >
+          <span>Alan <span class="gradient-text">Oliveira</span></span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center gap-7 text-sm font-medium">
+          <a href="#inicio" class="hover:text-cyan-500 transition-colors"
+            >Início</a
+          >
+          <a href="#sobre" class="hover:text-cyan-500 transition-colors"
+            >Sobre</a
+          >
+          <a href="#competencias" class="hover:text-cyan-500 transition-colors"
+            >Competências</a
+          >
+          <a href="#projetos" class="hover:text-cyan-500 transition-colors"
+            >Projetos</a
+          >
+          <a href="#certificacoes" class="hover:text-cyan-500 transition-colors"
+            >Certificações</a
+          >
+          <a href="#contato" class="hover:text-cyan-500 transition-colors"
+            >Contato</a
+          >
+
+          <!-- Theme Toggle Button -->
+          <button
+            id="themeToggle"
+            aria-label="Alternar tema"
+            class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-amber-300 transition-colors"
+          >
+            <i id="themeIcon" class="fa-solid fa-sun text-base"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Controls -->
+        <div class="flex md:hidden items-center gap-2">
+          <button
+            id="themeToggleMobile"
+            aria-label="Alternar tema"
+            class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-300"
+          >
+            <i id="themeIconMobile" class="fa-solid fa-sun text-base"></i>
+          </button>
+          <button
+            id="mobileMenuBtn"
+            aria-label="Abrir menu"
+            class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+          >
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Dropdown Menu -->
+      <div
+        id="mobileMenu"
+        class="hidden md:hidden bg-white dark:bg-[#0f172a] border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2 text-sm font-medium shadow-lg"
+      >
+        <a
+          href="#inicio"
+          class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 mobile-link"
+          >Início</a
+        >
+        <a
+          href="#sobre"
+          class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 mobile-link"
+          >Sobre</a
+        >
+        <a
+          href="#competencias"
+          class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 mobile-link"
+          >Competências</a
+        >
+        <a
+          href="#projetos"
+          class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 mobile-link"
+          >Projetos</a
+        >
+        <a
+          href="#certificacoes"
+          class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 mobile-link"
+          >Certificações</a
+        >
+        <a
+          href="#contato"
+          class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 mobile-link"
+          >Contato</a
+        >
+      </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section
+      id="inicio"
+      class="relative min-h-screen flex items-center pt-20 pb-16 overflow-hidden"
+    >
+      <!-- Ambient Glow -->
+      <div class="hero-glow -top-24 -left-24"></div>
+      <div class="hero-glow bottom-0 right-0 opacity-60"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+        <div class="max-w-3xl">
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-600 dark:text-cyan-400 text-xs sm:text-sm font-semibold mb-6"
+          >
+            <span
+              class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"
+            ></span>
+            Disponível para oportunidades em TI &amp; Cloud
+          </div>
+
+          <h1
+            class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-5 text-slate-900 dark:text-white"
+          >
+            Olá, eu sou <br class="hidden sm:block" />
+            <span class="gradient-text">Alan Costa de Oliveira</span>
+          </h1>
+
+          <p
+            class="text-lg sm:text-xl text-slate-600 dark:text-slate-300 leading-relaxed mb-8"
+          >
+            Profissional em transição para TI com foco em
+            <strong class="text-slate-900 dark:text-white font-semibold"
+              >Cloud Computing (AWS &amp; Google Cloud)</strong
+            >,
+            <strong class="text-slate-900 dark:text-white font-semibold"
+              >Linux &amp; Redes</strong
+            >
+            e desenvolvimento
+            <strong class="text-slate-900 dark:text-white font-semibold"
+              >Full Stack (Java &amp; Angular)</strong
+            >. Baseado em Santo André – SP.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap gap-4 mb-10">
+            <a
+              href="#projetos"
+              class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-emerald-500 text-white font-semibold shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:-translate-y-0.5 transition-all flex items-center gap-2"
+            >
+              <i class="fa-solid fa-folder-open"></i> Ver Projetos
+            </a>
+            <a
+              href="#contato"
+              class="px-6 py-3.5 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-white font-semibold hover:border-cyan-500 dark:hover:border-cyan-500 hover:-translate-y-0.5 transition-all flex items-center gap-2"
+            >
+              <i class="fa-solid fa-paper-plane"></i> Entrar em Contato
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div
+            class="flex items-center gap-4 text-slate-500 dark:text-slate-400"
+          >
+            <a
+              href="https://www.linkedin.com/in/alancostadeoliveira/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              class="w-11 h-11 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 flex items-center justify-center hover:text-cyan-500 hover:border-cyan-500 transition-all text-lg shadow-sm"
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a
+              href="https://github.com/alancostaoliveira"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub"
+              class="w-11 h-11 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 flex items-center justify-center hover:text-cyan-500 hover:border-cyan-500 transition-all text-lg shadow-sm"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a
+              href="mailto:alancostaoliveira@hotmail.com"
+              aria-label="Email"
+              class="w-11 h-11 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 flex items-center justify-center hover:text-cyan-500 hover:border-cyan-500 transition-all text-lg shadow-sm"
+            >
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SOBRE MIM SECTION ==================== -->
+    <section
+      id="sobre"
+      class="py-20 bg-white dark:bg-[#0f172a]/60 border-y border-slate-200/70 dark:border-slate-800/70"
+    >
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="mb-12">
+          <span
+            class="text-cyan-500 font-semibold text-sm uppercase tracking-wider"
+            >Sobre Mim</span
+          >
+          <h2
+            class="font-display text-3xl sm:text-4xl font-bold mt-2 text-slate-900 dark:text-white"
+          >
+            Trajetória &amp; Experiência
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left Column: Bio -->
+          <div
+            class="lg:col-span-7 space-y-5 text-slate-600 dark:text-slate-300 leading-relaxed text-base"
+          >
+            <p>
+              Estou em transição de carreira para a área de tecnologia,
+              construindo uma base sólida e prática em
+              <strong>Computação em Nuvem (AWS e Google Cloud)</strong>,
+              <strong>Linux</strong>, <strong>Redes de Computadores</strong> e
+              desenvolvimento
+              <strong>Full Stack (Java, Angular e JavaScript)</strong>.
+            </p>
+            <p>
+              Meu objetivo é atuar como
+              <strong>Analista de Suporte Técnico Júnior</strong> (ou
+              estágio/trainee em Cloud/TI), onde eu possa aplicar meus
+              conhecimentos em troubleshooting, monitoramento, documentação
+              técnica e atendimento ao usuário, mantendo evolução contínua.
+            </p>
+
+            <!-- Education Mini Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3">
+              <div
+                class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70"
+              >
+                <div
+                  class="flex items-center gap-2 text-cyan-500 font-semibold text-sm mb-1"
+                >
+                  <i class="fa-solid fa-graduation-cap"></i> Unicesumar
+                </div>
+                <h3 class="font-bold text-slate-900 dark:text-white text-sm">
+                  Bacharelado em Engenharia de Software
+                </h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                  02/2024 – 12/2028 (em andamento)
+                </p>
+              </div>
+              <div
+                class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70"
+              >
+                <div
+                  class="flex items-center gap-2 text-emerald-500 font-semibold text-sm mb-1"
+                >
+                  <i class="fa-solid fa-network-wired"></i> Unicesumar
+                </div>
+                <h3 class="font-bold text-slate-900 dark:text-white text-sm">
+                  CST em Redes de Computadores
+                </h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                  02/2027 – 12/2028 (em andamento)
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Experience Highlight -->
+          <div class="lg:col-span-5">
+            <div
+              class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 shadow-sm"
+            >
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span
+                  class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-semibold"
+                  >Experiência Atual</span
+                >
+                <span
+                  class="text-xs text-slate-500 dark:text-slate-400 font-medium"
+                  >06/2024 – Atual</span
+                >
+              </div>
+              <h3
+                class="font-display font-bold text-lg text-slate-900 dark:text-white"
+              >
+                Lopes Segurança – Vigilante
+              </h3>
+              <p
+                class="text-xs text-cyan-600 dark:text-cyan-400 font-medium mb-4"
+              >
+                Habilidades transferíveis para Suporte &amp; Infraestrutura de
+                TI
+              </p>
+              <ul
+                class="space-y-2.5 text-sm text-slate-600 dark:text-slate-300"
+              >
+                <li class="flex items-start gap-2.5">
+                  <i
+                    class="fa-solid fa-check text-emerald-500 mt-1 text-xs"
+                  ></i>
+                  <span
+                    ><strong>Controle de acesso e triagem:</strong> rigoroso
+                    cumprimento de normas de segurança e autorização.</span
+                  >
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i
+                    class="fa-solid fa-check text-emerald-500 mt-1 text-xs"
+                  ></i>
+                  <span
+                    ><strong>Monitoramento preventivo (CFTV):</strong> inspeções
+                    periódicas para identificar e prevenir
+                    vulnerabilidades.</span
+                  >
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i
+                    class="fa-solid fa-check text-emerald-500 mt-1 text-xs"
+                  ></i>
+                  <span
+                    ><strong>Gestão de incidentes e relatórios:</strong>
+                    resposta ágil a emergências e registro detalhado de
+                    ocorrências e passagens de plantão.</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMPETÊNCIAS TÉCNICAS ==================== -->
+    <section id="competencias" class="py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="mb-12">
+          <span
+            class="text-cyan-500 font-semibold text-sm uppercase tracking-wider"
+            >Habilidades</span
+          >
+          <h2
+            class="font-display text-3xl sm:text-4xl font-bold mt-2 text-slate-900 dark:text-white"
+          >
+            Competências Técnicas
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Card 1: Cloud & DevOps -->
+          <div
+            class="p-6 rounded-2xl bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 hover:border-cyan-500/50 transition-all shadow-sm"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-cyan-500/10 text-cyan-500 flex items-center justify-center text-xl mb-4"
+            >
+              <i class="fa-solid fa-cloud"></i>
+            </div>
+            <h3
+              class="font-display font-bold text-lg text-slate-900 dark:text-white mb-3"
+            >
+              Cloud Computing &amp; DevOps
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >AWS EC2</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >S3</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >IAM</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >VPC</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >CloudWatch</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Lambda</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >DynamoDB</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Cognito</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-xs font-medium"
+                >GCP Compute Engine</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-xs font-medium"
+                >Cloud SQL</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-xs font-medium"
+                >Cloud Storage</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-xs font-medium"
+                >Cloud Armor</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-xs font-medium"
+                >App Engine / Run</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-xs font-medium"
+                >GKE</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-xs font-medium"
+                >Terraform</span
+              >
+            </div>
+          </div>
+
+          <!-- Card 2: OS & Redes -->
+          <div
+            class="p-6 rounded-2xl bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 hover:border-cyan-500/50 transition-all shadow-sm"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center text-xl mb-4"
+            >
+              <i class="fa-solid fa-server"></i>
+            </div>
+            <h3
+              class="font-display font-bold text-lg text-slate-900 dark:text-white mb-3"
+            >
+              Sistemas Operacionais &amp; Redes
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Linux (CLI)</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Kali Linux</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Ubuntu Server</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Dual-boot</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Cisco Packet Tracer</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Networking Basics</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Huawei eKit</span
+              >
+            </div>
+          </div>
+
+          <!-- Card 3: Linguagens & Web -->
+          <div
+            class="p-6 rounded-2xl bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 hover:border-cyan-500/50 transition-all shadow-sm"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-cyan-500/10 text-cyan-500 flex items-center justify-center text-xl mb-4"
+            >
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3
+              class="font-display font-bold text-lg text-slate-900 dark:text-white mb-3"
+            >
+              Linguagens &amp; Web
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Java</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Spring Boot</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Angular</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >JavaScript</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Python</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >HTML5</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >CSS3</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Node.js</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >C</span
+              >
+            </div>
+          </div>
+
+          <!-- Card 4: Bancos de Dados & Ferramentas -->
+          <div
+            class="p-6 rounded-2xl bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 hover:border-cyan-500/50 transition-all shadow-sm"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center text-xl mb-4"
+            >
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <h3
+              class="font-display font-bold text-lg text-slate-900 dark:text-white mb-3"
+            >
+              Bancos de Dados &amp; Ferramentas
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >MySQL</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >PostgreSQL (pgAdmin)</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Git</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >GitHub / CLI</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >IntelliJ IDEA</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >VS Code</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Notion</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Draw.io</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJETOS SECTION ==================== -->
+    <section
+      id="projetos"
+      class="py-20 bg-white dark:bg-[#0f172a]/60 border-y border-slate-200/70 dark:border-slate-800/70"
+    >
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10"
+        >
+          <div>
+            <span
+              class="text-cyan-500 font-semibold text-sm uppercase tracking-wider"
+              >Portfólio</span
+            >
+            <h2
+              class="font-display text-3xl sm:text-4xl font-bold mt-2 text-slate-900 dark:text-white"
+            >
+              Projetos em Destaque
+            </h2>
+          </div>
+
+          <!-- Interactive Filter Buttons -->
+          <div class="flex flex-wrap gap-2" id="projectFilters">
+            <button
+              data-filter="all"
+              class="filter-btn active px-4 py-2 rounded-lg text-sm font-semibold bg-cyan-500 text-white transition-all"
+            >
+              Todos
+            </button>
+            <button
+              data-filter="java-c"
+              class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all"
+            >
+              Java / C
+            </button>
+            <button
+              data-filter="web"
+              class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all"
+            >
+              Web
+            </button>
+            <button
+              data-filter="cloud"
+              class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all"
+            >
+              Cloud
+            </button>
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+          id="projectsGrid"
+        >
+          <!-- Project 1 -->
+          <article
+            class="project-card flex flex-col justify-between p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 hover:border-cyan-500/60 hover:-translate-y-1 transition-all"
+            data-category="java-c"
+          >
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span
+                  class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 text-xs font-semibold"
+                  >Java / CLI</span
+                >
+                <span class="text-xs text-slate-500 dark:text-slate-400"
+                  >Jan 2026</span
+                >
+              </div>
+              <h3
+                class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2"
+              >
+                Sistema Bancário Digital (CLI)
+              </h3>
+              <p
+                class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4"
+              >
+                Aplicação de linha de comando em Java aplicando POO
+                (encapsulamento, herança, polimorfismo e abstração), limite de
+                cheque especial, CRUD de clientes e persistência em arquivo
+                <code>.txt</code>.
+              </p>
+            </div>
+            <div
+              class="pt-4 border-t border-slate-200 dark:border-slate-700/70 flex items-center justify-between"
+            >
+              <span
+                class="text-xs font-medium text-slate-500 dark:text-slate-400"
+                >Java • POO • Arquivos</span
+              >
+              <a
+                href="https://github.com/alancostaoliveira"
+                target="_blank"
+                rel="noopener"
+                class="text-sm font-semibold text-cyan-600 dark:text-cyan-400 hover:underline flex items-center gap-1"
+              >
+                GitHub
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article
+            class="project-card flex flex-col justify-between p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 hover:border-cyan-500/60 hover:-translate-y-1 transition-all"
+            data-category="java-c"
+          >
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span
+                  class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-semibold"
+                  >C / Java &amp; MySQL</span
+                >
+                <span class="text-xs text-slate-500 dark:text-slate-400"
+                  >Nov 2025 – Nov 2026</span
+                >
+              </div>
+              <h3
+                class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2"
+              >
+                Gestão de Biblioteca Universitária
+              </h3>
+              <p
+                class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4"
+              >
+                Desenvolvimento modular em C e evolução em Java e MySQL com
+                Scrum (equipe de 4 pessoas). Redução de 30% no tempo de
+                empréstimos e <strong>premiado como melhor da turma</strong> na
+                Feira de Tecnologia.
+              </p>
+            </div>
+            <div
+              class="pt-4 border-t border-slate-200 dark:border-slate-700/70 flex items-center justify-between"
+            >
+              <span
+                class="text-xs font-medium text-slate-500 dark:text-slate-400"
+                >Java • C • MySQL • Scrum</span
+              >
+              <a
+                href="https://github.com/alancostaoliveira"
+                target="_blank"
+                rel="noopener"
+                class="text-sm font-semibold text-cyan-600 dark:text-cyan-400 hover:underline flex items-center gap-1"
+              >
+                GitHub
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article
+            class="project-card flex flex-col justify-between p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 hover:border-cyan-500/60 hover:-translate-y-1 transition-all"
+            data-category="web"
+          >
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span
+                  class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 text-xs font-semibold"
+                  >Web / Freelance</span
+                >
+                <span class="text-xs text-slate-500 dark:text-slate-400"
+                  >Jul – Ago 2026</span
+                >
+              </div>
+              <h3
+                class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2"
+              >
+                Site Manicure (Freelance)
+              </h3>
+              <p
+                class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4"
+              >
+                Site responsivo em HTML, CSS e JavaScript com SEO aplicado,
+                aumentando o tráfego orgânico em 40% e as vendas online em 25%
+                nos primeiros 2 meses.
+              </p>
+            </div>
+            <div
+              class="pt-4 border-t border-slate-200 dark:border-slate-700/70 flex items-center justify-between"
+            >
+              <span
+                class="text-xs font-medium text-slate-500 dark:text-slate-400"
+                >HTML5 • CSS3 • JS • SEO</span
+              >
+              <a
+                href="https://github.com/alancostaoliveira"
+                target="_blank"
+                rel="noopener"
+                class="text-sm font-semibold text-cyan-600 dark:text-cyan-400 hover:underline flex items-center gap-1"
+              >
+                GitHub
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty state for Cloud filter -->
+        <div
+          id="emptyProjectsMsg"
+          class="hidden text-center py-12 px-4 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 mt-6"
+        >
+          <i class="fa-solid fa-cloud-arrow-up text-3xl text-cyan-500 mb-3"></i>
+          <p class="font-semibold text-slate-800 dark:text-white">
+            Laboratórios Cloud em documentação
+          </p>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+            Em breve novos projetos hands-on de AWS (EC2, IAM, VPC) e Google
+            Cloud serão publicados aqui e no GitHub.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICAÇÕES SECTION ==================== -->
+    <section id="certificacoes" class="py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="mb-12">
+          <span
+            class="text-cyan-500 font-semibold text-sm uppercase tracking-wider"
+            >Qualificações</span
+          >
+          <h2
+            class="font-display text-3xl sm:text-4xl font-bold mt-2 text-slate-900 dark:text-white"
+          >
+            Licenças &amp; Certificações
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div
+            class="p-5 rounded-xl bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 flex gap-4 items-start"
+          >
+            <div
+              class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-500 flex items-center justify-center shrink-0"
+            >
+              <i class="fa-brands fa-aws text-xl"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900 dark:text-white">
+                Escola da Nuvem – AWS re/Start
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300">
+                Fundamentos de Computação em Nuvem (2026 – 300h)
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="p-5 rounded-xl bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 flex gap-4 items-start"
+          >
+            <div
+              class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-500 flex items-center justify-center shrink-0"
+            >
+              <i class="fa-solid fa-certificate text-lg"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900 dark:text-white">
+                AWS Skill Builder
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300">
+                AWS Cloud Practitioner Essentials (2026)
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="p-5 rounded-xl bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 flex gap-4 items-start"
+          >
+            <div
+              class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0"
+            >
+              <i class="fa-brands fa-google text-lg"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900 dark:text-white">
+                Google Cloud
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300">
+                Google Cloud Computing Foundations &amp; Skill Badges (Compute
+                Engine, Google Cloud Armor)
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="p-5 rounded-xl bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 flex gap-4 items-start"
+          >
+            <div
+              class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0"
+            >
+              <i class="fa-solid fa-network-wired text-lg"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900 dark:text-white">
+                Cisco Networking Academy
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300">
+                Networking Basics, Cisco Packet Tracer &amp; HTML Essentials
+                (2026)
+              </p>
+            </div>
+          </div>
+
+          <!-- DIO Full Width Card -->
+          <div
+            class="md:col-span-2 p-6 rounded-xl bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70"
+          >
+            <div class="flex items-center gap-3 mb-3">
+              <div
+                class="w-10 h-10 rounded-lg bg-gradient-to-br from-cyan-500 to-emerald-500 text-white flex items-center justify-center shrink-0"
+              >
+                <i class="fa-solid fa-award text-lg"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-900 dark:text-white">
+                  Digital Innovation One (DIO) – +335h em 9 Bootcamps
+                  (2025–2026)
+                </h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400">
+                  Formações práticas em Cloud, Linux, Back-end e Front-end
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Linux Fundamentals (23h)</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Java Developer (76h)</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Java Fundamentals (45h)</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Angular Developer (37h)</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >JavaScript Developer (39h)</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >CSS Web Developer (43h)</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >HTML Web Developer (21h)</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >Lógica de Programação (41h)</span
+              >
+              <span
+                class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-xs font-medium"
+                >GitHub Certification (10h)</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTATO SECTION ==================== -->
+    <section
+      id="contato"
+      class="py-20 bg-white dark:bg-[#0f172a]/60 border-t border-slate-200/70 dark:border-slate-800/70"
+    >
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="mb-12">
+          <span
+            class="text-cyan-500 font-semibold text-sm uppercase tracking-wider"
+            >Contato</span
+          >
+          <h2
+            class="font-display text-3xl sm:text-4xl font-bold mt-2 text-slate-900 dark:text-white"
+          >
+            Vamos conversar?
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Direct Contact Cards -->
+          <div class="lg:col-span-5 space-y-4">
+            <a
+              href="mailto:alancostaoliveira@hotmail.com"
+              class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 hover:border-cyan-500 transition-all"
+            >
+              <div
+                class="w-11 h-11 rounded-lg bg-cyan-500/10 text-cyan-500 flex items-center justify-center text-lg"
+              >
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">
+                  E-mail
+                </div>
+                <div
+                  class="font-semibold text-sm text-slate-900 dark:text-white"
+                >
+                  alancostaoliveira@hotmail.com
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="https://wa.me/5511984353498"
+              target="_blank"
+              rel="noopener"
+              class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 hover:border-emerald-500 transition-all"
+            >
+              <div
+                class="w-11 h-11 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center text-xl"
+              >
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">
+                  Telefone / WhatsApp
+                </div>
+                <div
+                  class="font-semibold text-sm text-slate-900 dark:text-white"
+                >
+                  (11) 98435-3498
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/alancostadeoliveira/"
+              target="_blank"
+              rel="noopener"
+              class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 hover:border-cyan-500 transition-all"
+            >
+              <div
+                class="w-11 h-11 rounded-lg bg-cyan-500/10 text-cyan-500 flex items-center justify-center text-xl"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">
+                  LinkedIn
+                </div>
+                <div
+                  class="font-semibold text-sm text-slate-900 dark:text-white"
+                >
+                  linkedin.com/in/alancostadeoliveira
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="https://github.com/alancostaoliveira"
+              target="_blank"
+              rel="noopener"
+              class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 hover:border-cyan-500 transition-all"
+            >
+              <div
+                class="w-11 h-11 rounded-lg bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-white flex items-center justify-center text-xl"
+              >
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">
+                  GitHub
+                </div>
+                <div
+                  class="font-semibold text-sm text-slate-900 dark:text-white"
+                >
+                  github.com/alancostaoliveira
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="lg:col-span-7">
+            <form
+              id="contactForm"
+              class="p-6 sm:p-8 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 space-y-4"
+            >
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label
+                    for="name"
+                    class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5"
+                    >Seu Nome</label
+                  >
+                  <input
+                    type="text"
+                    id="name"
+                    required
+                    placeholder="Ex: João Silva"
+                    class="w-full px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 outline-none text-sm transition-all"
+                  />
+                </div>
+                <div>
+                  <label
+                    for="email"
+                    class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5"
+                    >Seu E-mail</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    required
+                    placeholder="joao@empresa.com"
+                    class="w-full px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 outline-none text-sm transition-all"
+                  />
+                </div>
+              </div>
+              <div>
+                <label
+                  for="message"
+                  class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5"
+                  >Mensagem</label
+                >
+                <textarea
+                  id="message"
+                  rows="4"
+                  required
+                  placeholder="Escreva sua mensagem ou proposta..."
+                  class="w-full px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 outline-none text-sm transition-all resize-none"
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-emerald-500 text-white font-semibold shadow-md shadow-cyan-500/20 hover:shadow-cyan-500/40 transition-all flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-paper-plane"></i> Enviar Mensagem
+              </button>
+              <div
+                id="formFeedback"
+                class="hidden p-3 rounded-lg text-sm font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer
+      class="py-8 border-t border-slate-200 dark:border-slate-800 text-center text-sm text-slate-500 dark:text-slate-400"
+    >
+      <div class="max-w-6xl mx-auto px-4">
+        <p>© 2026 Alan Costa de Oliveira. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
